@@ -8,4 +8,4 @@ B.S. CS at Ohio State, M.S. CS at Georgia Tech.
 - **Kalshi Market Maker** — low-latency market-making engine in C++ on Linux
 - Previously systems and infrastructure engineering at JPMorgan Chase and as a founding engineer
 
-[uzairbeg.com](https://www.uzairbeg.com/) · [LinkedIn](https://www.linkedin.com/in/uzair-beg/)
+[uzairbeg.com](https://www.uzairbeg.com/) · [writing](https://www.uzairbeg.com/writing) · [LinkedIn](https://www.linkedin.com/in/uzair-beg/)
